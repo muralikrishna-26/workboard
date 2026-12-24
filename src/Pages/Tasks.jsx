@@ -71,7 +71,12 @@ function Tasks() {
           value={description}
           onChange={(e) => setDescription(e.target.value)}
         />
-
+        <input
+          type="search"
+          placeholder="Search tasks..."
+          value={searchQuery}
+          onChange={(e) => setSearchQuery(e.target.value)}
+        />
         <button type="submit">Add Task</button>
       </form>
 
