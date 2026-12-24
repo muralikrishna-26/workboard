@@ -1,7 +1,7 @@
 function Dashboard() {
   return (
     <div>
-      <h1>WorkBoard Dashboard</h1>
+      <h1>Welcome to WorkBoard</h1>
 
       <p>Welcome to your Task Management App!</p>
 
