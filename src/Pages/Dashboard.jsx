@@ -9,6 +9,8 @@ function Dashboard() {
         <h3>Total Tasks: 10</h3>
         <h3>Pending Tasks: 5</h3>
         <h3>Completed Tasks: 5</h3>
+        <h3>Overdue Tasks: 2</h3>
+        <h3>Upcoming Tasks: 3</h3>
       </div>
     </div>
   );
