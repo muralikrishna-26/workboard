@@ -4,6 +4,7 @@ function Dashboard() {
       <h1>Welcome to WorkBoard</h1>
 
       <p>Welcome to your Task Management App!</p>
+      <p>Here you can manage your tasks efficiently and stay organized.</p>
 
       <div>
         <h3>Total Tasks: 10</h3>
